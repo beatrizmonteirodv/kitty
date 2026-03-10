@@ -1,0 +1,6 @@
+hi = input ("Oi: ")
+oi = " /\\_/\\"
+ola="( o.o )"
+hello= " > ^ <"
+
+print (f"{oi}\n{ola}\n{ hello}\n")
